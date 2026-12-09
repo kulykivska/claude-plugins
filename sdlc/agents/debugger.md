@@ -23,7 +23,7 @@ Method:
    with curl/pytest where possible) before moving on.
 5. When the problem is the Mac itself (network drops, Wi-Fi settings that
    hang, a slow machine, a background job that keeps failing), run
-   `bash "$(ls -d ~/.claude/plugins/cache/*/sdlc/*/scripts 2>/dev/null | tail -1)/mac-inventory.sh" --problems`
+   `bash "$(ls -d "${CLAUDE_CONFIG_DIR:-$HOME/.claude}"/plugins/cache/*/sdlc/*/scripts 2>/dev/null | sort -V | tail -1)/mac-inventory.sh" --problems`
    (or `mac-inventory --problems` if it is on PATH) before anything else.
    It is read-only and flags crash loops, failed launchd jobs, a nearly full
    disk, static IPs, odd MTU, proxies and extensions waiting for approval.
