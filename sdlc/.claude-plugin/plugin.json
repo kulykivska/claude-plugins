@@ -1,7 +1,7 @@
 {
   "name": "sdlc",
-  "version": "1.2.0",
-  "description": "Task lifecycle: new-task (BA authoring + contradiction gate + Gherkin), requirements, plan-task, task-review, debug, qa skills + architect, debugger and requirements-analyst subagents.",
+  "version": "1.3.0",
+  "description": "Task lifecycle: new-task (BA authoring + contradiction gate + Gherkin), requirements, plan-task, task-review, debug, qa skills + architect, debugger and requirements-analyst subagents, and mac-inventory (read-only report of background jobs and network settings on a Mac).",
   "author": {
     "name": "Engineering"
   }
