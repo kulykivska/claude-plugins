@@ -1,0 +1,8 @@
+{
+  "name": "wall-e",
+  "version": "1.0.0",
+  "description": "Cleans up after finished work: removes linked git worktrees once their pull request is merged. Off until WALLE_WORKTREE_ROOTS lists the folders to sweep.",
+  "author": {
+    "name": "Engineering"
+  }
+}

@@ -23,9 +23,9 @@
       "description": "Blocking safety hooks: destructive Fly.io/prod-DB ops, force-push to main, AI attribution in commits, secrets/PII in staged and pushed diffs."
     },
     {
-      "name": "janitor",
-      "source": "./janitor",
-      "description": "Cleans up after finished work: removes linked git worktrees once their pull request is merged. Off until JANITOR_WORKTREE_ROOTS lists the folders to sweep."
+      "name": "wall-e",
+      "source": "./wall-e",
+      "description": "Cleans up after finished work: removes linked git worktrees once their pull request is merged. Off until WALLE_WORKTREE_ROOTS lists the folders to sweep."
     },
     {
       "name": "coach",
