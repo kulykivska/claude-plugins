@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Remove linked git worktrees whose pull request is merged. Off until
-JANITOR_WORKTREE_ROOTS lists the folders to sweep (colon separated).
+WALLE_WORKTREE_ROOTS lists the folders to sweep (colon separated).
 
 SessionStart sweeps at most once a day; a `gh pr merge` in Bash sweeps right away.
 The work runs in a detached process, so a session never waits for it."""
 import json, os, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 
-STATE = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache"), "janitor")
+STATE = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache"), "wall-e")
 STAMP = os.path.join(STATE, "clean-worktrees.stamp")
 LOG = os.path.join(STATE, "clean-worktrees.log")
 DAY = 86400
@@ -92,7 +92,7 @@ def sweep(roots):
 
 
 def main():
-    roots = [r for r in os.environ.get("JANITOR_WORKTREE_ROOTS", "").split(":") if r]
+    roots = [r for r in os.environ.get("WALLE_WORKTREE_ROOTS", "").split(":") if r]
     if not roots:
         return
     os.makedirs(STATE, exist_ok=True)
