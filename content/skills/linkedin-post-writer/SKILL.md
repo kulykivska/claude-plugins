@@ -123,6 +123,9 @@ When writing a post, always output:
 2. **HOOK ANALYSIS** — one sentence on why the opening line should work
 3. **RECOMMENDED MEDIA** — specific description of what image/graphic to create or attach
 4. **BEST TIME TO POST** — Tue/Thu/Sat, 8–14:00 PT (San Diego time)
+5. **SAFETY CHECK**: read `${CLAUDE_PLUGIN_ROOT}/references/publication-safety.md`, run it on the final post, image text and first comment, and show its safety line. Fix blocked text before presenting the post; show flagged fragments with a safer version.
+
+Strong opinions belong on technology and the industry. When this skill asks for a more provocative angle, do not take it from politics. If the user asks for a political post, write it calmly and flag it.
 
 If the user gives you a topic, identify which tier it belongs to and apply the corresponding formula. If the topic fits Tier 1 or Tier 4, push for a stronger, more opinionated angle — the data consistently shows that neutral posts underperform.
 
