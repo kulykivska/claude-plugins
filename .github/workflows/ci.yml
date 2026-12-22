@@ -27,5 +27,7 @@ jobs:
         run: python3 scripts/validate.py
       - name: Guardrail hook cases
         run: python3 scripts/test_guardrails.py
+      - name: Worktree cleanup cases
+        run: python3 scripts/test_clean_worktrees.py
       - name: remove-ai-marks server security tests
         run: python3 content/skills/remove-ai-marks/service/tests/test_server_security.py
