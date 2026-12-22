@@ -252,8 +252,11 @@ class Startup(unittest.TestCase):
             for line in proc.stderr:  # type: ignore[union-attr]
                 lines.append(line)
                 if "service" in line and "on http://" in line:
+                    code = proc.poll()
                     break
-            code = proc.poll()
+            else:
+                # stderr closes slightly before the process ends, so wait for the exit code.
+                code = proc.wait(timeout=10)
         finally:
             proc.terminate()
             proc.wait(timeout=10)
