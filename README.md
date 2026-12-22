@@ -1,6 +1,6 @@
 # claude-plugins
 
-Twenty-one Claude Code plugins I use every day across a Python backend, a
+Twenty-two Claude Code plugins I use every day across a Python backend, a
 React web app, a SwiftUI client and an ML pipeline: 36 skills, 18 subagents, 8
 blocking and coaching hooks, LSP servers and monitors. One marketplace, shared
 by every project instead of copied into each repo.
@@ -221,7 +221,8 @@ flowchart LR
 | `pre-push-review` | skill | Fix-and-verify review before any `git push` (pairs with the user-level pre-push gate hook). |
 | `daily` | skills | `morning` (kickoff recap from git + transcripts + memory) and `evening` (wind-down: today's recap, tomorrow's top 3, wellbeing + who to reach out to). |
 | `guardrails` | blocking hooks | Vetoes destructive Fly ops (destroy/scale-0/secrets unset), DROP/TRUNCATE/unbounded DELETE via DB clients, force-push or delete of main, rm -rf of home, kubectl delete in prod, AI attribution in commits, secrets/PII in staged + pushed diffs. |
-| `coach` | non-blocking hooks | Per-stack nudges on edit (Python/TS/Swift, FEATURE_COLS sync reminder, no long dashes in UI text), session banner, failure hints (ports, Docker reload, Fly release_command), uncommitted reminder. Optional: set `COACH_WORKTREE_ROOTS` to a colon-separated list of folders and linked worktrees there are removed once their PR is merged; anything uncommitted, unpushed, in use, or holding a `.env` stays. |
+| `coach` | non-blocking hooks | Per-stack nudges on edit (Python/TS/Swift, FEATURE_COLS sync reminder, no long dashes in UI text), session banner, failure hints (ports, Docker reload, Fly release_command), uncommitted reminder. |
+| `janitor` | non-blocking hook | Removes linked worktrees once their PR is merged, after `gh pr merge` and once a day. Set `JANITOR_WORKTREE_ROOTS` to a colon-separated list of folders to turn it on; anything uncommitted, unpushed, in use, or holding a `.env` stays. |
 | `sdlc` | skills + subagents | requirements → plan-task → implement → qa → task-review loop, plus `architect` and `debugger` subagents (the debugger runs `sdlc/scripts/mac-inventory.sh`, a read-only report of launchd jobs, crash loops and network settings, when the Mac itself misbehaves), `engineering-standards` (the one list writing and reviewing both work from) and `behaviour-events` (analytics ship with the feature). |
 | `reviewers` | subagents | `python-reviewer`, `web-reviewer`, `swiftui-reviewer`, `ml-reviewer` (LORO gate, leakage, cross-repo FEATURE_COLS sync). |
 | `fly-ops` | skills | `deploy` (incl. release_command gotcha), `fly-logs`, `incident` triage with known failure modes. |

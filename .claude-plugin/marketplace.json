@@ -23,6 +23,11 @@
       "description": "Blocking safety hooks: destructive Fly.io/prod-DB ops, force-push to main, AI attribution in commits, secrets/PII in staged and pushed diffs."
     },
     {
+      "name": "janitor",
+      "source": "./janitor",
+      "description": "Cleans up after finished work: removes linked git worktrees once their pull request is merged. Off until JANITOR_WORKTREE_ROOTS lists the folders to sweep."
+    },
+    {
       "name": "coach",
       "source": "./coach",
       "description": "Non-blocking coaching hooks: per-stack nudges on edit (Python/TS/Swift, FEATURE_COLS sync, no em-dashes in UI text), session banner, failure hints, uncommitted reminder."
