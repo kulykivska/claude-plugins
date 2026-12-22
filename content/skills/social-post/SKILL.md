@@ -22,5 +22,8 @@ description: >-
    backlog and ask for a themed plan first.
 4. **Review against voice rules**: no long dashes, hook survives the fold,
    numbers are real, English (or Ukrainian on request).
-5. Deliver drafts ready to paste. Do NOT post anywhere yourself; publishing
+5. **Safety check**: read `${CLAUDE_PLUGIN_ROOT}/references/publication-safety.md` and run it on every
+   draft, reply and caption. Fix blocked text, show flagged fragments with a
+   safer version, and put the safety line above each draft.
+6. Deliver drafts ready to paste. Do NOT post anywhere yourself; publishing
    is the owner's click.
