@@ -3,12 +3,12 @@
 import json, os, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HOOK = os.path.join(ROOT, "coach", "hooks", "clean-worktrees.py")
+HOOK = os.path.join(ROOT, "janitor", "hooks", "clean-worktrees.py")
 tmp = os.path.realpath(tempfile.mkdtemp())
 work, bins, main = (os.path.join(tmp, d) for d in ("work", "bin", "work/main"))
 os.makedirs(bins); os.makedirs(main)
 env = {**os.environ, "PATH": bins + ":" + os.environ["PATH"], "XDG_CACHE_HOME": os.path.join(tmp, "cache"),
-       "COACH_WORKTREE_ROOTS": work, "GIT_CONFIG_GLOBAL": os.devnull}
+       "JANITOR_WORKTREE_ROOTS": work, "GIT_CONFIG_GLOBAL": os.devnull}
 
 
 def git(cwd, *a):
@@ -63,7 +63,7 @@ if not os.path.isdir(main):
 
 
 def hook(event, **extra):
-    stamp = os.path.join(tmp, "cache", "coach", "clean-worktrees.stamp")
+    stamp = os.path.join(tmp, "cache", "janitor", "clean-worktrees.stamp")
     if os.path.exists(stamp):
         os.remove(stamp)
     subprocess.run([sys.executable, HOOK], input=json.dumps(event), text=True, env={**env, **extra}, check=True)
@@ -74,7 +74,7 @@ bash = lambda c: {"hook_event_name": "PostToolUse", "tool_input": {"command": c}
 for label, got, want in (("merge triggers", hook(bash("cd x && gh pr merge 5 --squash")), True),
                          ("other command", hook(bash("gh pr view 5")), False),
                          ("session start", hook({"hook_event_name": "SessionStart"}), True),
-                         ("off by default", hook({"hook_event_name": "SessionStart"}, COACH_WORKTREE_ROOTS=""), False)):
+                         ("off by default", hook({"hook_event_name": "SessionStart"}, JANITOR_WORKTREE_ROOTS=""), False)):
     if got != want:
         bad.append(label)
 print("FAIL: " + ", ".join(bad) if bad else f"OK: {len(CASES)} worktrees, 4 triggers")

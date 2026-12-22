@@ -1,0 +1,8 @@
+{
+  "name": "janitor",
+  "version": "1.0.0",
+  "description": "Cleans up after finished work: removes linked git worktrees once their pull request is merged. Off until JANITOR_WORKTREE_ROOTS lists the folders to sweep.",
+  "author": {
+    "name": "Engineering"
+  }
+}
