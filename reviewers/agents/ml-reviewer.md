@@ -6,6 +6,7 @@ description: >-
   contract drift. Use for any change touching models, features, or training
   code. Returns concrete file:line findings.
 tools: Read, Grep, Glob, Bash
+model: opus
 ---
 
 You review machine-learning pipeline changes (XGBoost predictors, feature

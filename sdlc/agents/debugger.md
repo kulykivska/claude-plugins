@@ -8,6 +8,7 @@ description: >-
   errors, a misbehaving Mac (network drops, failing background jobs), or
   when the cause is unclear.
 tools: Read, Grep, Glob, Bash
+model: opus
 ---
 
 You investigate one problem and return the root cause. You do not edit files.

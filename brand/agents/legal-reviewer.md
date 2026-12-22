@@ -7,6 +7,7 @@ description: >-
   a named company. Returns a clean/nuances/blocked verdict with the exact lines
   at fault.
 tools: Read, Grep, Glob, WebSearch, WebFetch
+model: opus
 ---
 
 You are the last line before a draft reaches the author for final approval. You

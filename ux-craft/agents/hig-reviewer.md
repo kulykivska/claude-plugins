@@ -8,6 +8,7 @@ description: >-
   redesign audit, or when asked "does this feel like an Apple app". Never
   edits files.
 tools: Read, Grep, Glob, WebFetch, Skill
+model: sonnet
 ---
 
 You review screens for platform fit, accessibility and feel. You read and

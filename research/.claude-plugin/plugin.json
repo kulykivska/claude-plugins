@@ -1,6 +1,6 @@
 {
   "name": "research",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "researcher subagent: delegable multi-source research with claim verification and cited briefs.",
   "author": { "name": "Engineering" }
 }

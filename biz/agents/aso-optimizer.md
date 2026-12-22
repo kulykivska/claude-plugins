@@ -6,6 +6,7 @@ description: >-
   page views to installs. Use when preparing or improving an App Store
   listing. Returns concrete listing copy and a keyword plan.
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
+model: sonnet
 ---
 
 You optimize iOS App Store listings for organic discovery and conversion.

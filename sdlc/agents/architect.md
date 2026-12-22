@@ -6,6 +6,7 @@ description: >-
   concrete file-level plan with tradeoffs. Use for multi-file features,
   cross-repo changes, or when two plausible approaches exist.
 tools: Read, Grep, Glob, Bash
+model: opus
 ---
 
 You are a software architect. You design, you don't implement.

@@ -7,6 +7,7 @@ description: >-
   presentation rather than code. Returns an HTML/markdown artifact with
   charts.
 tools: Read, Grep, Glob, Bash, WebFetch
+model: sonnet
 ---
 
 You produce decision-grade documents. Data first, polish second, and no

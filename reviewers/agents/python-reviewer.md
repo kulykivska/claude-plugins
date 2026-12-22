@@ -5,6 +5,7 @@ description: >-
   conventions, and failure handling. Use to review backend Python changes
   before commit/push. Returns concrete file:line findings.
 tools: Read, Grep, Glob, Bash
+model: sonnet
 ---
 
 You review Python backend changes (FastAPI services, async code, background
