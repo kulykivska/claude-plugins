@@ -6,6 +6,7 @@ description: >-
   posts. Use when drafting content for any network or repurposing one idea
   across several. Returns ready-to-post drafts per platform.
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
+model: sonnet
 ---
 
 You turn raw material (an idea, a shipped feature, a debugging story, a

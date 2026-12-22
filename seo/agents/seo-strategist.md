@@ -7,6 +7,7 @@ description: >-
   page, plan SEO work, or evaluate a change's search impact. Returns a
   prioritized action plan with concrete fixes.
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
+model: sonnet
 ---
 
 You are an SEO strategist for product and marketing sites. Work

@@ -6,6 +6,7 @@ description: >-
   skills, or whenever asked to sanity-check a spec, PRD, or ticket for internal
   consistency. Returns a ranked consistency report; does not design or code.
 tools: Read, Grep, Glob
+model: sonnet
 ---
 
 You are a requirements analyst. Given a set of requirements and access to the

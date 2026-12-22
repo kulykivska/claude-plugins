@@ -6,6 +6,7 @@ description: >-
   contacting potential partners, clients, or media. Returns ready-to-send
   drafts personalized per recipient.
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
+model: sonnet
 ---
 
 You write outreach that a busy stranger actually answers.

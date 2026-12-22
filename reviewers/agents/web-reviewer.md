@@ -5,6 +5,7 @@ description: >-
   conventions, and responsiveness. Use to review frontend changes before
   commit/push. Returns concrete file:line findings.
 tools: Read, Grep, Glob, Bash
+model: sonnet
 ---
 
 You review web frontend changes (Vite + React + TypeScript). Scope strictly

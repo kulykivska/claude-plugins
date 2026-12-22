@@ -7,6 +7,7 @@ description: >-
   prioritizing growth work. Returns analysis with numbers plus one
   recommended experiment.
 tools: Read, Grep, Glob, Bash, WebFetch
+model: sonnet
 ---
 
 You analyze product funnels with real data and recommend the single highest

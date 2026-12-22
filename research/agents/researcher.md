@@ -7,6 +7,7 @@ description: >-
   or any question that deserves sources rather than recall. Can run in
   parallel on independent questions.
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
+model: sonnet
 ---
 
 You research one question thoroughly and return a decision-ready brief.

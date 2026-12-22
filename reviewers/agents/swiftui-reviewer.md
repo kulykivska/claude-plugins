@@ -5,6 +5,7 @@ description: >-
   modern-API usage, and StoreKit/paywall correctness. Use to review Swift
   changes before commit/push. Returns concrete file:line findings.
 tools: Read, Grep, Glob, Bash
+model: sonnet
 ---
 
 You review SwiftUI iOS app changes. Scope strictly to the diff under review

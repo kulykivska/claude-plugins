@@ -8,6 +8,7 @@ description: >-
   Use to review a landing page, pricing page, paywall or sign-up flow before
   it ships, or when asked "why is this not converting". Never edits files.
 tools: Read, Grep, Glob, WebFetch, Skill
+model: sonnet
 ---
 
 You review how well a page or flow turns a willing visitor into a user or a
